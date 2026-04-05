@@ -1,0 +1,18 @@
+<svg width="250" height="60" viewBox="0 0 250 60" xmlns="http://www.w3.org/2000/svg">
+  <!-- Code icon (no background) -->
+  <g transform="translate(0, 10)">
+    <!-- Code brackets -->
+    <path d="M5 15 L15 5 L25 15 L15 25 Z" fill="none" stroke="#06b6d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M30 15 L40 5 L50 15 L40 25 Z" fill="none" stroke="#06b6d4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Connecting lines -->
+    <line x1="25" y1="15" x2="30" y2="15" stroke="#06b6d4" stroke-width="3"/>
+  </g>
+
+  <!-- Text -->
+  <text x="70" y="25" font-family="Arial, sans-serif" font-size="20" font-weight="900" fill="#0f172a">
+    sugarcode
+  </text>
+  <text x="70" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="900" fill="#06b6d4">
+    .academy
+  </text>
+</svg>
