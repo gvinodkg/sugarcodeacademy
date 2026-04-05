@@ -2,9 +2,8 @@ import React, { useState } from 'react';
 import { 
   Code, Trophy, Users, CheckCircle, 
   ChevronRight, Briefcase, ChevronDown,
-  MonitorPlay, Zap, Calendar, BookOpen
+  MonitorPlay, Zap, Calendar
 } from 'lucide-react';
-import logo from './logo5.png';
 
 const Header = () => (
   <></>
@@ -25,7 +24,7 @@ const Hero = () => (
         The definitive program for developers
       </div>
       <h1 className="text-4xl md:text-6xl font-extrabold text-slate-900 tracking-tight mb-6">
-        Master <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-500 to-blue-600">Data Structures & Algorithms</span>
+        Master Data Structures & Algorithms
       </h1>
       <p className="mt-4 max-w-2xl text-lg text-slate-600 mx-auto mb-10">
         Crack top-tier tech interviews and build a foundation that separates great engineers from average ones. A rigorous 12-week journey from basics to advanced mastery.
